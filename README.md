@@ -1,7 +1,7 @@
-# Paramichha BOM
+# Param ichha BOM
 
-One version for all Paramichha libraries. Import the BOM, then add the libraries you need
-**without versions**: you always get a set that was released and tested together.
+This Maven BOM manages dependency versions for four Param ichha libraries.
+Import it to omit version numbers from those dependencies.
 
 ## Use
 
@@ -43,8 +43,8 @@ It works next to Spring Boot's parent or BOM: a project can import many BOMs.
 | [TestKit](https://github.com/smmakvana/paramichha-testkit) | `com.paramichha:testkit` |
 | [datafactory-catalog](https://github.com/smmakvana/datafactory-catalog) | `com.paramichha:datafactory-catalog` (test fixtures) |
 
-Only Paramichha artifacts. Third-party versions (DataFaker, Jakarta Validation, JUnit...) stay
-under your project's control.
+The BOM lists these artifacts in `dependencyManagement`. Third-party
+versions remain under your project's control.
 
 ## Why it is not a child of paramichha-dev
 
